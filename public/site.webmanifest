@@ -1,0 +1,16 @@
+{
+  "name": "Mackenzie Barry",
+  "short_name": "Mackenzie",
+  "description": "Modern landing page design and frontend development.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#0e7490",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
